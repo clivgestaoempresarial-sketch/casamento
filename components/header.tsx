@@ -22,7 +22,15 @@ export function Header() {
           rel="noopener noreferrer"
           className="font-sans text-[0.65rem] sm:text-[0.75rem] md:text-[0.8125rem] font-medium tracking-wide text-[#fff3dc] transition-colors hover:text-white active:text-[#a37253] focus:text-[#a37253] whitespace-nowrap"
         >
-          Hospedagens & Dicas
+          Hospedagem & Dicas
+        </Link>
+        <Link
+          href="https://sites.wedy.com/laura-guilherme-zhoc"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-sans text-[0.65rem] sm:text-[0.75rem] md:text-[0.8125rem] font-medium tracking-wide text-[#fff3dc] transition-colors hover:text-white active:text-[#a37253] focus:text-[#a37253] whitespace-nowrap"
+        >
+          Confirme a sua Presença
         </Link>
         <Link
           href="https://sites.icasei.com.br/guilhermeelaura10/pages/37351567"
